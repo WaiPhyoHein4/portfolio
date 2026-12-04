@@ -12,7 +12,7 @@ window.SITE = {
   "bio2": "Through Formula Student and research projects I’ve worked across EV systems, cost engineering and technical pitching. I’m looking for internships and opportunities in automotive, EV and mobility engineering.",
   "email": "phyoheinwai107@gmail.com",
   "linkedin": "https://www.linkedin.com/in/waiphyoheinku",
-  "photo": "images/profile.jpg"
+  "photo": "images/new profile.jpg"
  },
  "cats": {
   "certs": [
